@@ -1,0 +1,20 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Amber — Read aloud (FOREGROUND_SERVICE_MEDIA_PLAYBACK)</title>
+<style>body{margin:0;background:#16120B;color:#F2E7D3;font-family:system-ui,sans-serif;display:flex;flex-direction:column;align-items:center;padding:24px}h1{font-size:1.2rem;overflow-wrap:anywhere;text-align:center}video{display:block;width:min(360px,100%,calc((100vh - 120px) * 720 / 1760));height:auto;border-radius:12px;background:#000}p,ol{max-width:640px;line-height:1.7}ol{padding-left:1.4em}li{margin:2px 0}small{color:#BFAF95}a{color:#E8B04A}</style></head>
+<body><h1>Amber — FOREGROUND_SERVICE_MEDIA_PLAYBACK (Read aloud)</h1>
+<video src="fgs-media-playback-demo.mp4" width="720" height="1760" controls playsinline preload="metadata">Your browser can't play this video. <a href="fgs-media-playback-demo.mp4">Download the MP4</a>.</video>
+<p><a href="fgs-media-playback-demo.mp4">Open the video file (MP4, 59 s, 3.2 MB)</a></p>
+<p>In Amber's reader, the user taps <b>Read aloud</b> on a saved web page. The device's text-to-speech engine turns the article text into audio, and Amber plays it with MediaPlayer inside a foreground service of type <code>mediaPlayback</code>, so listening continues with the screen off or while another app is in front. Playback starts only when the user taps Read aloud. While reading or paused, Amber shows a media notification, and the notification shade and lock screen show controls (Previous, Play/Pause, Next, Stop) through a MediaSession. The service stops itself when reading ends, when the user taps Stop, on an error, or after 10 minutes paused.</p>
+<ol>
+<li>0:00 Open a page saved in Amber.</li>
+<li>0:06 The user taps Read aloud (the person-speaking icon, 5th from the left in the bottom bar). Playback starts at 0:08.</li>
+<li>0:17 Home: the app is in the background and the reading continues.</li>
+<li>0:20 Notification shade (media controls): Pause, then Play.</li>
+<li>0:31 Screen off: the reading continues (the screen recording is black here; listen to the audio).</li>
+<li>0:36 Lock screen media controls: Pause, then Play.</li>
+<li>0:44 Unlock and return to Amber from recent apps: still reading.</li>
+<li>0:53 The user taps ✕ (Stop reading aloud) on Amber's read-aloud bar: playback ends.</li>
+<li>0:56 Notification shade: Amber's media controls are gone.</li>
+</ol>
+<p><small>Recorded on an Android 15 emulator (API 35) with Amber 0.4.0 (versionCode 22), using the system screen recorder with device audio. The voice in the video is Amber reading the page aloud. Circles mark where the user taps.</small></p>
+<p><small>Page shown and read aloud: the English Wikipedia article <a href="https://en.wikipedia.org/wiki/Amber">Amber</a>. Text: <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>; photos: Wikimedia Commons, under the licenses shown on the article page. Amber (this app) is an independent app and is not affiliated with Wikipedia or the Wikimedia Foundation.</small></p>
+</body></html>
